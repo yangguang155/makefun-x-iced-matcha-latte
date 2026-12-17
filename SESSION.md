@@ -26,4 +26,4 @@ Verified by running `MAKEFUN_OUTPUT_DIR=$(mktemp -d) python3 main.py` from the e
 
 ## Status
 
-Built locally only; no repository created and nothing submitted in this step.
+Repository created and pushed publicly: `yangguang155/makefun-x-iced-matcha-latte` (initial commit `082da2f83bcd72977e4bdb0bbf4aadd78b6b9a97`). Revision 2 then independently re-verified the entry (333 characters / 334 bytes, no trailing newline, ° = 0xC2 0xB0 at byte offset 20; recipe re-checked against the brief item by item) and recorded the findings in `README.md`, leaving the entry text byte-identical. Bundling/submission is a separate step, not done here.
